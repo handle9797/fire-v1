@@ -22,6 +22,12 @@
       box-shadow: 0 2px 12px rgba(0, 0, 0, 0.03);
       border: 1px solid #E5E8EB;
     }
+    .m-card {
+      background: #F8FAFC;
+      border: 1px solid #E2E8F0;
+      border-radius: 16px;
+      padding: 14px;
+    }
     .tabular-nums { font-variant-numeric: tabular-nums; }
     code {
       background-color: #F1F5F9;
@@ -153,7 +159,8 @@
       <!-- 핵심 이벤트 타임라인 -->
       <div class="app-card p-5 space-y-3">
         <h3 class="text-base font-bold text-slate-900">주요 이벤트 및 마일스톤 (2026~2043년)</h3>
-        <div class="overflow-x-auto">
+        <!-- PC Table -->
+        <div class="hidden md:block overflow-x-auto">
           <table class="w-full text-xs text-left border-collapse">
             <thead>
               <tr class="bg-slate-100 text-slate-700">
@@ -173,6 +180,58 @@
             </tbody>
           </table>
         </div>
+        <!-- Mobile Card View -->
+        <div class="md:hidden space-y-2.5 text-xs">
+          <div class="m-card space-y-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-bold text-slate-900">2026년 12월 (만 48세)</span>
+              <span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-slate-200 text-slate-700">사전 준비·연말정산</span>
+            </div>
+            <p class="text-slate-700 leading-relaxed">연저펀(세공 600만+안세공 900만) 전액 441640 전환. IRP(300만) 머니마켓 90+S&amp;P500 210 유지. ISA(400만) 441640 유지. CMA 3,800만 확보.</p>
+          </div>
+          <div class="m-card space-y-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-bold text-slate-900">2027년 (만 49세)</span>
+              <span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-amber-100 text-amber-800">무급휴직 1년</span>
+            </div>
+            <p class="text-slate-700 leading-relaxed">2027년 1월 연저펀(안세공) 1,800만 추가(누적 2,700만, 441640). 직장가입자 건보 유지, 생활비는 CMA(2,000만)에서 인출.</p>
+          </div>
+          <div class="m-card bg-blue-50/70 border-blue-200 space-y-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-bold text-blue-900">2028년 1월 (만 50세)</span>
+              <span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-blue-600 text-white">본격 출발</span>
+            </div>
+            <p class="text-slate-800 leading-relaxed">SCHD 7억, ISA 441640 1억, 연저펀(안세공, 441640) 4,500만, CMA 1.1억 세팅. 사학연금 퇴직수당 3,516.87만 비과세 수령.</p>
+          </div>
+          <div class="m-card space-y-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-bold text-slate-900">2029~2033년 (매년 1월)</span>
+              <span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-indigo-100 text-indigo-800">CMA→연저펀 이전</span>
+            </div>
+            <p class="text-slate-700 leading-relaxed">매년 1월 CMA에서 1,800만을 연저펀(안세공)으로 이체해 441640 매수. 2033년 1월 안세공 1억 3,500만 / CMA 2,000만 완성.</p>
+          </div>
+          <div class="m-card space-y-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-bold text-slate-900">2033년 12월 (만 55세)</span>
+              <span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-800">연금 개시</span>
+            </div>
+            <p class="text-slate-700 leading-relaxed">삼성증권 앱 '연금개시 신청'(일시금 해지 금지). 월 약 100~125만 원 저율과세(3.3~5.5%)·건보료 0원 수령 시작.</p>
+          </div>
+          <div class="m-card space-y-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-bold text-slate-900">2041년 12월 (만 63세)</span>
+              <span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-800">사학연금 개시</span>
+            </div>
+            <p class="text-slate-700 leading-relaxed">예상 월 1,701,200원(현재가치, 세전). 사학연금의 50%만 건보료 산정 소득에 반영.</p>
+          </div>
+          <div class="m-card space-y-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-bold text-slate-900">2043년 12월 (만 65세)</span>
+              <span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-purple-100 text-purple-800">평생 연금 완성</span>
+            </div>
+            <p class="text-slate-700 leading-relaxed">과거 4년(48개월) 연계 월 12~18만 추가. 공적연금 총합 월 182~188만 원(물가연동) 완성.</p>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -188,7 +247,9 @@
           </div>
           <span class="text-xs font-bold bg-blue-50 text-blue-600 px-2.5 py-1 rounded-full">연금 한도 연 1,800만 원 준수</span>
         </div>
-        <div class="overflow-x-auto">
+
+        <!-- PC Table -->
+        <div class="hidden md:block overflow-x-auto">
           <table class="w-full text-xs text-right border-collapse tabular-nums">
             <thead>
               <tr class="bg-slate-100 text-slate-700">
@@ -214,6 +275,10 @@
             </tbody>
           </table>
         </div>
+
+        <!-- Mobile Card View -->
+        <div id="roadmapMobileCards" class="md:hidden space-y-2.5 text-xs tabular-nums"></div>
+
         <p class="text-[11px] text-slate-500">※ 2028~2033년 연저펀(안세공)에 매년 1,800만 원을 납입하는 동안 IRP 추가 납입은 중단하고 기존 300만 원을 유지합니다.</p>
       </div>
 
@@ -227,7 +292,8 @@
         </div>
         <div class="app-card p-5 lg:col-span-7 space-y-3">
           <h3 class="text-sm font-bold text-slate-900">2028년 1월 출발 시점 포트폴리오 및 월 현금흐름</h3>
-          <div class="overflow-x-auto">
+          <!-- PC Table -->
+          <div class="hidden md:block overflow-x-auto">
             <table class="w-full text-xs text-left border-collapse">
               <thead>
                 <tr class="bg-slate-100 text-slate-700">
@@ -247,6 +313,29 @@
                 <tr class="bg-blue-50/70"><td class="p-2 border border-slate-200 font-extrabold text-blue-900">최종 월 실수령액</td><td class="p-2 border border-slate-200" colspan="3">월 80만 소비 후 잉여 148~161만 원 QLD 적립</td><td class="p-2 border border-slate-200 text-right font-extrabold text-blue-700">228.2~241.0만</td></tr>
               </tbody>
             </table>
+          </div>
+          <!-- Mobile Card View -->
+          <div class="md:hidden space-y-2 text-xs tabular-nums">
+            <div class="m-card flex justify-between items-center">
+              <div><p class="font-bold text-slate-900">해외 직투 - SCHD</p><p class="text-[11px] text-slate-500">7억 원 · 연 3.00% (2,100만)</p></div>
+              <span class="font-bold text-slate-900">월 148.8만</span>
+            </div>
+            <div class="m-card flex justify-between items-center">
+              <div><p class="font-bold text-slate-900">중개형 ISA - 441640</p><p class="text-[11px] text-slate-500">1억 원 · 연 10.30% (1,030만)</p></div>
+              <span class="font-bold text-slate-900">월 73.0~85.8만</span>
+            </div>
+            <div class="m-card flex justify-between items-center">
+              <div><p class="font-bold text-slate-900">CMA 비상금</p><p class="text-[11px] text-slate-500">1억 1,000만 · 연 2.80% (308만)</p></div>
+              <span class="font-bold text-slate-900">월 21.7만</span>
+            </div>
+            <div class="m-card bg-rose-50/70 border-rose-200 flex justify-between items-center">
+              <div><p class="font-bold text-rose-800">지역 건보료 (금융소득분)</p><p class="text-[11px] text-rose-600">과표 2,408만 · 실효율 7.63%</p></div>
+              <span class="font-bold text-rose-700">-15.3만</span>
+            </div>
+            <div class="m-card bg-blue-50 border-blue-200 flex justify-between items-center">
+              <div><p class="font-extrabold text-blue-900">최종 월 실수령액</p><p class="text-[11px] text-blue-700">월 80만 소비 후 148~161만 QLD 적립</p></div>
+              <span class="font-extrabold text-blue-700 text-sm">228.2~241.0만</span>
+            </div>
           </div>
           <p class="text-[11px] text-slate-500">※ 별도 연금계좌 5,400만 원(세공 600 + 안세공 4,500 + IRP 300)에서 발생하는 분배금(월 약 43.8만 원)은 계좌 내에서 전액 441640에 재투자됩니다.</p>
         </div>
@@ -273,7 +362,8 @@
 
       <div class="app-card p-5 space-y-3">
         <h2 class="text-base font-bold text-slate-900">매년 1월 실행 체크리스트 (연례 루틴)</h2>
-        <div class="overflow-x-auto">
+        <!-- PC Table -->
+        <div class="hidden md:block overflow-x-auto">
           <table class="w-full text-xs text-left border-collapse">
             <thead>
               <tr class="bg-slate-100 text-slate-700">
@@ -290,11 +380,35 @@
             </tbody>
           </table>
         </div>
+        <!-- Mobile Card View -->
+        <div class="md:hidden space-y-2.5 text-xs">
+          <div class="m-card space-y-1.5">
+            <span class="font-bold text-slate-900">2027년 1월</span>
+            <p class="text-slate-700 leading-relaxed"><strong>필수 액션:</strong> CMA 1,800만 → 연저펀(안세공) 이체 → 441640 전액 매수 (누적 2,700만). 잔여 CMA 2,000만은 휴직 생활비 분리.</p>
+            <p class="text-slate-500 leading-relaxed"><strong>상시 루틴:</strong> 월 생활비 CMA 인출. 연저펀·ISA 분배금 매월 재투자.</p>
+          </div>
+          <div class="m-card bg-blue-50/60 border-blue-200 space-y-1.5">
+            <span class="font-bold text-blue-900">2028년 1월 (파이어 출발)</span>
+            <p class="text-slate-800 leading-relaxed"><strong>필수 액션:</strong> ① SCHD 7억, ISA 1억(441640), CMA 1.1억 세팅. ② CMA 1,800만 → 연저펀(안세공) 이체 후 441640 매수 (누적 4,500만).</p>
+            <p class="text-slate-600 leading-relaxed"><strong>상시 루틴:</strong> 매달 ISA 원화 배당으로 80만 소비. SCHD 분기배당금 달러 QLD 적립 시작.</p>
+          </div>
+          <div class="m-card space-y-1.5">
+            <span class="font-bold text-slate-900">2029~2033년 (매년 1월, 5회)</span>
+            <p class="text-slate-700 leading-relaxed"><strong>필수 액션:</strong> CMA 잔액에서 매년 1,800만 → 연저펀(안세공) 이체 → 441640 전액 매수 (2033년 CMA 2,000만 도달).</p>
+            <p class="text-slate-500 leading-relaxed"><strong>상시 루틴:</strong> 매월 ISA 원화 생활비 인출, 연저펀 441640 수동 재매수, 분기별 QLD 적립.</p>
+          </div>
+          <div class="m-card space-y-1.5">
+            <span class="font-bold text-slate-900">2033년 12월 (만 55세)</span>
+            <p class="text-slate-700 leading-relaxed"><strong>필수 액션:</strong> 삼성증권 앱 연금저축·IRP '연금개시 신청'(일시금 해지 금지). 연 1,500만 이하 저율과세(3.3~5.5%) 수령 개시.</p>
+            <p class="text-slate-500 leading-relaxed"><strong>상시 루틴:</strong> ISA는 2033년 이후에도 비과세·9.9% 분리과세 1억 원 월배당 엔진으로 유지.</p>
+          </div>
+        </div>
       </div>
 
       <div class="app-card p-5 space-y-3">
         <h2 class="text-base font-bold text-slate-900">타임라인별 현금흐름 및 자금 출처 (2027~2043년 이후)</h2>
-        <div class="overflow-x-auto">
+        <!-- PC Table -->
+        <div class="hidden md:block overflow-x-auto">
           <table class="w-full text-xs text-left border-collapse">
             <thead>
               <tr class="bg-slate-100 text-slate-700">
@@ -313,6 +427,34 @@
             </tbody>
           </table>
         </div>
+        <!-- Mobile Card View -->
+        <div class="md:hidden space-y-2.5 text-xs">
+          <div class="m-card space-y-1">
+            <div class="flex justify-between items-center"><span class="font-bold text-slate-900">1단계: 휴직기 (2027, 49세)</span><span class="font-bold text-slate-900">월 약 160만 원</span></div>
+            <p class="text-slate-600">CMA 비상금(2,000만) 인출 (441640 총 4,000만 분배금 재투자)</p>
+            <p class="text-[11px] text-slate-400">전략: 예행연습, 직장 건보 유지</p>
+          </div>
+          <div class="m-card space-y-1">
+            <div class="flex justify-between items-center"><span class="font-bold text-slate-900">2단계: 배당여행 (28~33.11)</span><span class="font-bold text-slate-900">월 228~241만 원</span></div>
+            <p class="text-slate-600">SCHD(148.8) + ISA(73~85.8) + CMA(21.7→4.0) - 건보료(-15.3→-14.2)</p>
+            <p class="text-[11px] text-slate-400">전략: 월 80만 소비, 6년 QLD 원금 1억+</p>
+          </div>
+          <div class="m-card bg-blue-50/50 border-blue-200 space-y-1">
+            <div class="flex justify-between items-center"><span class="font-bold text-blue-900">3단계: 연금개시 (33.12~41.11)</span><span class="font-bold text-blue-600">월 311~349만 원+</span></div>
+            <p class="text-slate-700">SCHD·ISA·CMA(211~224+) + 연금저축·IRP(100~125) + 배당성장분</p>
+            <p class="text-[11px] text-blue-700">전략: 80만 소비 후 230~270만 QLD</p>
+          </div>
+          <div class="m-card bg-emerald-50/50 border-emerald-200 space-y-1">
+            <div class="flex justify-between items-center"><span class="font-bold text-emerald-900">4단계: 사학연금 (41.12~43.11)</span><span class="font-bold text-emerald-700">월 481~519만 원+</span></div>
+            <p class="text-slate-700">사학연금(170) + 연금저축·IRP(100~125) + SCHD·ISA·CMA(211~224+)</p>
+            <p class="text-[11px] text-emerald-700">전략: 여유로운 소비·여행 (종소세 수용)</p>
+          </div>
+          <div class="m-card bg-emerald-50/70 border-emerald-300 space-y-1">
+            <div class="flex justify-between items-center"><span class="font-bold text-emerald-900">5단계: 평생완성 (43.12~)</span><span class="font-extrabold text-emerald-700">월 493~537만 원+</span></div>
+            <p class="text-slate-700">사학(170) + 국민연계(12~18) + 연금(100~125) + 금융자산</p>
+            <p class="text-[11px] text-emerald-800">전략: 공적연금 182~188만 평생 완성</p>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -328,7 +470,8 @@
         <div class="h-64 relative">
           <canvas id="growthChart"></canvas>
         </div>
-        <div class="overflow-x-auto pt-2">
+        <!-- PC Table -->
+        <div class="hidden md:block overflow-x-auto pt-2">
           <table class="w-full text-xs text-right border-collapse tabular-nums">
             <thead>
               <tr class="bg-slate-100 text-slate-700">
@@ -350,12 +493,15 @@
             </tbody>
           </table>
         </div>
+        <!-- Mobile Card View -->
+        <div id="simMobileCards" class="md:hidden space-y-2.5 pt-1 text-xs tabular-nums"></div>
       </div>
 
       <div class="app-card p-5 space-y-3">
         <h3 class="text-base font-bold text-slate-900">부록: 연저펀 7년(2026.12~2033.12) 시장 시나리오 비교</h3>
         <p class="text-xs text-slate-500">연저펀 총 투입 원금 1억 4,100만 원 기준 (IRP 300만 제외), 분배금·매매차익 과세이연 100% 재투자 가정</p>
-        <div class="overflow-x-auto">
+        <!-- PC Table -->
+        <div class="hidden md:block overflow-x-auto">
           <table class="w-full text-xs text-left border-collapse">
             <thead>
               <tr class="bg-slate-100 text-slate-700">
@@ -376,6 +522,8 @@
             </tbody>
           </table>
         </div>
+        <!-- Mobile Card View -->
+        <div id="scenarioMobileCards" class="md:hidden space-y-2.5 text-xs tabular-nums"></div>
       </div>
     </section>
 
@@ -428,6 +576,88 @@
     let editingMemoRow = null;
     let allocChart = null;
     let growthChart = null;
+
+    function renderMobileCards() {
+      // 1. 자산 로드맵 카드
+      const roadmapData = [
+        { date: "2026년 말", badge: "사전 준비", badgeCls: "bg-slate-200 text-slate-700", cardCls: "", schd: "-", penTax: "600만", irp: "300만", penNonTax: "900만", isa: "400만", cma: "3,800만", total: "6,000만 원" },
+        { date: "2027년 (휴직)", badge: "예행연습", badgeCls: "bg-amber-100 text-amber-800", cardCls: "", schd: "-", penTax: "600만", irp: "300만", penNonTax: "2,700만", isa: "400만", cma: "2,000만", total: "6,000만 원" },
+        { date: "2028년 1월", badge: "본격 출발", badgeCls: "bg-blue-600 text-white", cardCls: "bg-blue-50/60 border-blue-200", schd: "70,000만", penTax: "600만", irp: "300만", penNonTax: "4,500만", isa: "10,000만", cma: "11,000만", total: "96,400만 원" },
+        { date: "2029년 1월", badge: "이전 1회차", badgeCls: "bg-indigo-100 text-indigo-800", cardCls: "", schd: "70,000만", penTax: "600만", irp: "300만", penNonTax: "6,300만", isa: "10,000만", cma: "9,200만", total: "96,400만 원" },
+        { date: "2030년 1월", badge: "이전 2회차", badgeCls: "bg-indigo-100 text-indigo-800", cardCls: "", schd: "70,000만", penTax: "600만", irp: "300만", penNonTax: "8,100만", isa: "10,000만", cma: "7,400만", total: "96,400만 원" },
+        { date: "2031년 1월", badge: "이전 3회차", badgeCls: "bg-indigo-100 text-indigo-800", cardCls: "", schd: "70,000만", penTax: "600만", irp: "300만", penNonTax: "9,900만", isa: "10,000만", cma: "5,600만", total: "96,400만 원" },
+        { date: "2032년 1월", badge: "이전 4회차", badgeCls: "bg-indigo-100 text-indigo-800", cardCls: "", schd: "70,000만", penTax: "600만", irp: "300만", penNonTax: "11,700만", isa: "10,000만", cma: "3,800만", total: "96,400만 원" },
+        { date: "2033년 1월", badge: "이전 완료", badgeCls: "bg-emerald-600 text-white", cardCls: "bg-emerald-50/60 border-emerald-200", schd: "70,000만", penTax: "600만", irp: "300만", penNonTax: "13,500만", isa: "10,000만", cma: "2,000만", total: "96,400만 원" }
+      ];
+      document.getElementById("roadmapMobileCards").innerHTML = roadmapData.map(r => `
+        <div class="m-card ${r.cardCls} space-y-2">
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-bold text-slate-900">${r.date}</span>
+            <span class="px-2 py-0.5 rounded-full text-[11px] font-bold ${r.badgeCls}">${r.badge}</span>
+          </div>
+          <div class="grid grid-cols-2 gap-x-4 gap-y-1 text-slate-600">
+            <div class="flex justify-between"><span>SCHD (직투)</span><span class="font-semibold text-slate-900">${r.schd}</span></div>
+            <div class="flex justify-between"><span>중개형 ISA</span><span class="font-semibold text-slate-900">${r.isa}</span></div>
+            <div class="flex justify-between"><span>연저펀 안세공</span><span class="font-semibold text-emerald-700">${r.penNonTax}</span></div>
+            <div class="flex justify-between"><span>CMA 비상금</span><span class="font-semibold text-slate-900">${r.cma}</span></div>
+            <div class="flex justify-between"><span>연저펀 세공</span><span class="text-slate-700">${r.penTax}</span></div>
+            <div class="flex justify-between"><span>IRP</span><span class="text-slate-700">${r.irp}</span></div>
+          </div>
+          <div class="pt-1.5 border-t border-slate-200/80 flex justify-between items-center">
+            <span class="font-semibold text-slate-500">계좌 합계</span>
+            <span class="font-extrabold text-blue-700 text-sm">${r.total}</span>
+          </div>
+        </div>
+      `).join("");
+
+      // 2. 성장 시뮬레이션 카드
+      const simData = [
+        { date: "2028년 1월 (만 50세)", schd: "7.00억", isaCma: "2.10억", pen: "0.54억", qld: "0.00억 (시작)", total: "9.64억 원", hl: false },
+        { date: "2029년 1월 (만 51세)", schd: "7.28억", isaCma: "1.94억", pen: "0.80억", qld: "0.19억 (원금 0.18)", total: "10.21억 원", hl: false },
+        { date: "2030년 1월 (만 52세)", schd: "7.57억", isaCma: "1.78억", pen: "1.09억", qld: "0.40억 (원금 0.36)", total: "10.84억 원", hl: false },
+        { date: "2031년 1월 (만 53세)", schd: "7.87억", isaCma: "1.62억", pen: "1.42억", qld: "0.65억 (원금 0.55)", total: "11.56억 원", hl: false },
+        { date: "2032년 1월 (만 54세)", schd: "8.19억", isaCma: "1.46억", pen: "1.79억", qld: "0.94억 (원금 0.74)", total: "12.38억 원", hl: false },
+        { date: "2033년 1월 (만 55세)", schd: "8.52억", isaCma: "1.30억", pen: "2.20억", qld: "1.27억 (원금 0.94)", total: "13.29억 원", hl: true }
+      ];
+      document.getElementById("simMobileCards").innerHTML = simData.map(s => `
+        <div class="m-card ${s.hl ? 'bg-blue-50/60 border-blue-200' : ''} space-y-1.5">
+          <div class="font-bold ${s.hl ? 'text-blue-900' : 'text-slate-900'}">${s.date}</div>
+          <div class="space-y-1 text-slate-600">
+            <div class="flex justify-between"><span>SCHD 평가액</span><span class="font-semibold text-slate-900">${s.schd}</span></div>
+            <div class="flex justify-between"><span>ISA + CMA</span><span class="font-semibold text-slate-900">${s.isaCma}</span></div>
+            <div class="flex justify-between"><span>연금계좌 합계</span><span class="font-semibold text-slate-900">${s.pen}</span></div>
+            <div class="flex justify-between"><span>QLD 평가액</span><span class="font-semibold text-slate-900">${s.qld}</span></div>
+          </div>
+          <div class="pt-1.5 border-t border-slate-200/80 flex justify-between items-center">
+            <span class="font-semibold text-slate-500">총 자산 합계</span>
+            <span class="font-extrabold text-blue-700 text-sm">↗ ${s.total}</span>
+          </div>
+        </div>
+      `).join("");
+
+      // 3. 시장 시나리오 비교 카드
+      const scenarioData = [
+        { title: "1. 횡보·완만장", sub: "S&P 5.0% vs 441640 8.0%", sp: "1.75억", k: "1.99억", diff: "+2,418만", diffCls: "text-emerald-700", winner: "441640", wCls: "bg-emerald-100 text-emerald-800" },
+        { title: "2. 보통장", sub: "둘 다 연 8.5% 동일", sp: "2.04억", k: "2.04억", diff: "0원", diffCls: "text-slate-500", winner: "무승부", wCls: "bg-slate-200 text-slate-700" },
+        { title: "3. 강세장", sub: "S&P 12.0% vs 441640 9.5%", sp: "2.37억", k: "2.12억", diff: "-2,410만", diffCls: "text-rose-600", winner: "S&P500", wCls: "bg-blue-100 text-blue-700" },
+        { title: "4. 리포트 가정치", sub: "S&P 8.0% vs 441640 12.3%", sp: "1.99억", k: "2.40억", diff: "+4,045만", diffCls: "text-emerald-700", winner: "441640", wCls: "bg-emerald-100 text-emerald-800" },
+        { title: "5. 하락 후 반등장", sub: "2년 하락 → 5년 강세", sp: "2.20억", k: "1.93억", diff: "-2,656만", diffCls: "text-rose-600", winner: "S&P500", wCls: "bg-blue-100 text-blue-700" },
+        { title: "6. 막판 폭락장", sub: "6년 상승 → 2033년 하락", sp: "1.63억", k: "1.72억", diff: "+836만", diffCls: "text-emerald-700", winner: "441640", wCls: "bg-emerald-100 text-emerald-800" }
+      ];
+      document.getElementById("scenarioMobileCards").innerHTML = scenarioData.map(c => `
+        <div class="m-card space-y-1.5">
+          <div class="flex items-start justify-between gap-2">
+            <div><p class="font-bold text-slate-900">${c.title}</p><p class="text-[11px] text-slate-500">${c.sub}</p></div>
+            <span class="px-2 py-0.5 rounded-full text-[11px] font-bold shrink-0 ${c.wCls}">승: ${c.winner}</span>
+          </div>
+          <div class="grid grid-cols-3 gap-2 pt-1 text-center">
+            <div class="bg-white rounded-lg p-1.5 border border-slate-200"><div class="text-[10px] text-slate-400">S&amp;P500</div><div class="font-bold text-slate-900">${c.sp}</div></div>
+            <div class="bg-white rounded-lg p-1.5 border border-slate-200"><div class="text-[10px] text-slate-400">441640</div><div class="font-bold text-slate-900">${c.k}</div></div>
+            <div class="bg-white rounded-lg p-1.5 border border-slate-200"><div class="text-[10px] text-slate-400">차이</div><div class="font-bold ${c.diffCls}">${c.diff}</div></div>
+          </div>
+        </div>
+      `).join("");
+    }
 
     function escapeHtml(str) {
       return String(str || "")
@@ -696,6 +926,7 @@
       });
     }
 
+    renderMobileCards();
     initCharts();
     syncMemos();
   </script>
